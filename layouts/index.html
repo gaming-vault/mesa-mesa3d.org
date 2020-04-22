@@ -1,0 +1,66 @@
+{{ define "main" }}
+{{ partial "jumbotron.html" . }}
+
+<main class="container">
+  <style>
+    [data-toggle="collapse"] > a > svg {
+      display: inline-block;
+      float: right;
+      width: 1em;
+      height: 1em;
+      transition: all 0.2s;
+    }
+    [data-toggle="collapse"].collapsed > a > svg {
+      transform: rotate(180deg);
+    }
+
+    @media (min-width: 1200px) {
+      .collapse.open-on-xl {
+        display: block !important;
+        height: auto !important;
+        visibility: visible;
+      }
+    }
+  </style>
+
+  <h2 class="collapsed d-xl-none" data-toggle="collapse" data-target="#apis-collapse" aria-expanded="false" aria-controls="apis-collapse">
+    <a role="button">
+      Featured APIs
+      {{ partial "chevron-up.svg" . }}
+    </a>
+  </h2>
+  <p class="h2 d-none d-xl-block">Featured APIs</p>
+
+  {{ partial "apis.html" . }}
+
+  <hr>
+
+  <h2 class="collapsed" data-toggle="collapse" data-target="#drivers-collapse" aria-expanded="false" aria-controls="drivers-collapse">
+    <a role="button">
+      Supported Drivers
+      {{ partial "chevron-up.svg" . }}
+    </a>
+  </h2>
+
+  {{ partial "drivers.html" . }}
+
+  <hr>
+
+  <h2>Latest news</h2>
+
+  {{ $newsPages := where .Site.RegularPages "Type" "news" }}
+  {{ range first 3 $newsPages.ByPublishDate.Reverse }}
+  <h3>{{ .Title }}</h3>
+
+  {{ index (split .Content "</p>") 0 | safeHTML }}</p>
+
+  <a href="{{ .Permalink }}">Read full post</a>
+
+  <hr>
+
+  {{ end }}
+
+  <a href="{{ "/news/" | relURL }}">Read all news</a>
+
+</main>
+{{ end }}

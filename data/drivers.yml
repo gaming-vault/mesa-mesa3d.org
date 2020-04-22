@@ -1,0 +1,113 @@
+- name: AMD R200
+  description: >-
+    The R200 driver supports AMD's Radeon R200 GPU series. Due to the
+    age of the hardware, it's no longer very actively developed, and
+    it's entirely community maintained.
+- name: AMD R300
+  description: >-
+    The R300 driver supports AMD's Radeon R300 GPU series. Due to the
+    age of the hardware, it's no longer very actively developed, and
+    it's entirely community maintained.
+- name: AMD R600
+  description: >-
+    The R600 driver supports AMD's Radeon HD 2000 GPU series. It's
+    officially supported by AMD, and is one of two Linux drivers for
+    the hardware.
+- name: AMD RadeonSI
+  external_url: https://www.amd.com/en/support/kb/release-notes/amdgpu-installation
+  description: >-
+    The RadeonSI driver supports AMD's Southern Island GPUs and later.
+    It's officially supported by AMD, and is one of two Linux drivers
+    for the hardware.
+- name: AMD RADV
+  external_url: https://www.amd.com/en/support/kb/release-notes/amdgpu-installation
+  description: >-
+    The AMD RADV driver supports AMD's Southern Island GPUs and
+    later. It's not officially supported by AMD, but it's based on
+    public information provided by AMD.
+- name: Broadcom V3D
+  description: >-
+    The V3D driver supports Broadcom's VC5 and later GPUs, which is
+    found in the Raspberry Pi 4. It's officially supported by
+    Broadcom, and is the official Linux driver for the hardware.
+- name: Broadcom VC4
+  external_url: https://github.com/anholt/mesa/wiki/VC4
+  description: >-
+    The VC4 driver supports Broadcom's VC4 GPU, which is found among
+    other other things in most of the Raspberry Pis. It's officially
+    supported by Broadcom, and is one of two Linux drivers for the
+    hardware.
+- name: Etnaviv
+  external_url: https://github.com/etnaviv
+  description: >-
+    The Etnaviv driver supports the Vivante GCxxx series of embedded
+    GPUs. It's a reverse-engineered, community-developed driver, and
+    is not endorsed by Vivante.
+- name: Freedreno
+  external_url: https://github.com/freedreno
+  description: >-
+    The Freedreno driver supports the Qualcomm Adreno GPUs, from the
+    A2xx series to the A6xx series. It's a reverse-engineered,
+    community-developed driver, and is not endorsed by Qualcomm.
+- name: Intel ANV
+  external_url: https://01.org/linuxgraphics/community/mesa
+  description: >-
+    The ANV vulkan driver supports Intel's Gen 7 hardware and later.
+    It's officially supported by Intel and is their official Vulkan
+    driver for Linux.
+- name: i915
+  description: >-
+    The i915 driver supports Intel's GMA 916G as well as the i830,
+    i845 and i865 integrated GPU series. Due to the age of the
+    hardware, it's no longer very actively developed, and it's
+    entirely community maintained.
+- name: Intel i965
+  external_url: https://01.org/linuxgraphics/community/mesa
+  description: >-
+    The i965 driver supports Intel's Gen 4 hardware and later. It's
+    officially supported by Intel and is their default OpenGL driver
+    for Linux.
+- name: Intel Iris
+  external_url: https://01.org/linuxgraphics/community/mesa
+  description: >-
+    The Iris driver supports Intel's Gen 8 hardware and later. It's
+    officially supported by Intel and is their next-generation Linux
+    OpenGL driver.
+- name: Lima
+  external_url: https://gitlab.freedesktop.org/lima
+  description: >-
+    Lima is a free and open source driver for the ARM Mali-4xx family
+    of GPUs. It's reverse-engineered, community-developed driver, and
+    is not endorsed by ARM.
+- name: LLVMPipe
+  docs_article: llvmpipe.html
+  description: >-
+    The LLVMPipe driver is a high-performance software renderer. It's
+    useful for systems without a dedicated GPU, or in the process of
+    bringing up a platform. It uses LLVM as a code-generator to
+    dynamically compile efficient machine code for the CPU.
+- name: Nouveau
+  external_url: https://nouveau.freedesktop.org/wiki/
+  description: >-
+    The Nouveau drivers supports a large set of NVIDIA chips, ranging
+    from NV04 found in the Riva TNT card to NVF0 found in the GeForce
+    GTX 780, as well as most of the Tegra GPUs. It's a
+    reverse-engineered, community-developed driver, and is not
+    endorsed by NVIDIA.
+- name: Panfrost
+  external_url: https://panfrost.freedesktop.org/
+  description: >-
+    Panfrost is a free and open source driver for the ARM Mali Midgard
+    and Bifrost GPUs. It's reverse-engineered, community-developed
+    driver, and is not endorsed by ARM.
+- name: VirGL
+  external_url: https://virgil3d.github.io/
+  description: >-
+    The VirGL driver is a virtual GPU driver for sharing a GPU with a
+    host for virtual machines. It uses OpenGL or OpenGL ES on the host
+    to accelerate rendering.
+- name: Zink
+  description: >-
+    The Zink driver is a Gallium driver that emits Vulkan API calls instead of
+    targeting a specific GPU architecture. This can be used to get full desktop
+    OpenGL support on devices that only support Vulkan.
