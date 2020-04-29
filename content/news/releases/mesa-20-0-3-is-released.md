@@ -1,0 +1,8 @@
+---
+title:    "Mesa 20.0.3 is released"
+date:     2020-04-01 00:00:00
+category: releases
+tags:     []
+---
+[Mesa 20.0.3](/relnotes/20.0.3.html) is released. This is a bug fix
+release.
