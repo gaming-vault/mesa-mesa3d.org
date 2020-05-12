@@ -12,7 +12,7 @@ test:
 
 pages:
   script:
-  - hugo
+  - hugo --baseURL="$CI_PAGES_URL"
   artifacts:
     paths:
     - public
