@@ -1,0 +1,51 @@
+---
+Menu: main
+Title: Home
+Weight: -10
+---
+
+<style>
+  [data-toggle="collapse"] > a > svg {
+    display: inline-block;
+    float: right;
+    width: 1em;
+    height: 1em;
+    transition: all 0.2s;
+  }
+  [data-toggle="collapse"].collapsed > a > svg {
+    transform: rotate(180deg);
+  }
+
+  @media (min-width: 1200px) {
+    .collapse.open-on-xl {
+      display: block !important;
+      height: auto !important;
+      visibility: visible;
+    }
+  }
+</style>
+
+<h2 class="collapsed d-xl-none" data-toggle="collapse" data-target="#apis-collapse" aria-expanded="false" aria-controls="apis-collapse">
+  <a role="button">
+    Featured APIs
+    {{< chevron-up >}}
+  </a>
+</h2>
+<p class="h2 d-none d-xl-block">Featured APIs</p>
+
+{{< apis >}}
+
+<hr>
+
+<h2 class="collapsed" data-toggle="collapse" data-target="#drivers-collapse" aria-expanded="false" aria-controls="drivers-collapse">
+  <a role="button">
+    Supported Drivers
+    {{< chevron-up >}}
+  </a>
+</h2>
+
+{{< drivers >}}
+
+<hr>
+
+{{< latest-news >}}
