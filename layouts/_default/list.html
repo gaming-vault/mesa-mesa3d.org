@@ -3,9 +3,9 @@
 
 {{ $pages := .Paginator.Pages }}
 {{ range $pages.ByPublishDate.Reverse }}
-  <h2>{{ .Title | markdownify }}</h2>
+  <h2>{{ .Title }}</h2>
 
-  {{ index (split .Content "</p>") 0 | safeHTML }}</p>
+  <p>{{ .Summary }}</p>
 
   <a href="{{ .Permalink }}">Read full post</a>
   <hr>

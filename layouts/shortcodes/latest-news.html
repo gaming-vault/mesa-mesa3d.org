@@ -4,7 +4,7 @@
 {{ range first 3 $newsPages.ByPublishDate.Reverse }}
 <h3>{{ .Title }}</h3>
 
-{{ index (split .Content "</p>") 0 | safeHTML }}</p>
+<p>{{ .Summary }}</p>
 
 <a href="{{ .Permalink }}">Read full post</a>
 
