@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" id="gears" version="1.1" viewBox="0,0,130,130">
+<svg id="gears" viewBox="0,0,130,130">
   <defs>
     <style type="text/css"><![CDATA[
 @keyframes spin {
