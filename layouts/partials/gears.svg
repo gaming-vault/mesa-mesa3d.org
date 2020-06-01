@@ -19,7 +19,6 @@
       animation-name: spin;
       animation-iteration-count: infinite;
       animation-timing-function: linear;
-      animation-play-state: paused;
     }
 
     .red {
