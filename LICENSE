@@ -1,6 +1,18 @@
 MIT License
 
+Copyright (c) 1999-2019 Brian Paul <brianp@vmware.com>
+Copyright (c) 2012-2015 Andreas Boll <andreas.boll.dev@gmail.com>
+Copyright (c) 2013-2019 Emil Velikov <emil.l.velikov@gmail.com>
+Copyright (c) 2013-2014 Carl Worth <cworth@cworth.org>
+Copyright (c) 2013-2014 Ian Romanick <ian.d.romanick@intel.com>
+Copyright (c) 2015 Fabio Pedretti <fabio.ped@libero.it>
+Copyright (c) 2015 Zoë Blade <zoe@bytenoise.co.uk>
+Copyright (c) 2017-2020 Eric Engestrom <eric@engestrom.ch>
+Copyright (c) 2017-2019 Juan A. Suarez Romero <jasuarez@igalia.com>
+Copyright (c) 2017-2018 Andres Gomez <agomez@igalia.com>
+Copyright (c) 2018-2020 Dylan Baker <dylanx.c.baker@intel.com>
 Copyright (c) 2019-2020 Erik Faye-Lund <kusmabite@gmail.com>
+Copyright (c) 2019 Liviu Prodea <liviuprodea@yahoo.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
