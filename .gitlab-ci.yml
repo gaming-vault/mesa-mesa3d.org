@@ -12,7 +12,8 @@ test:
 
 pages:
   script:
-  - hugo --baseURL="$CI_PAGES_URL"
+  - test -n "$PAGES_DEPLOY_URL" || PAGES_DEPLOY_URL="$CI_PAGES_URL"
+  - hugo --baseURL="$PAGES_DEPLOY_URL"
   artifacts:
     paths:
     - public
