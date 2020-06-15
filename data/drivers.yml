@@ -4,13 +4,11 @@
     officially supported by AMD, and is one of two Linux drivers for
     the hardware.
 - name: AMD RadeonSI
-  external_url: https://www.amd.com/en/support/kb/release-notes/amdgpu-installation
   description: >-
     The RadeonSI driver supports AMD's Southern Island GPUs and later.
     It's officially supported by AMD, and is one of two Linux drivers
     for the hardware.
 - name: AMD RADV
-  external_url: https://www.amd.com/en/support/kb/release-notes/amdgpu-installation
   description: >-
     The AMD RADV driver supports AMD's Southern Island GPUs and
     later. It's not officially supported by AMD, but it's based on
