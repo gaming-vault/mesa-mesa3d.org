@@ -9,6 +9,8 @@ release."
 [Mesa 17.3.9](/relnotes/17.3.9.html) is released. This is a bug-fix
 release.
 
-NOTE: It is anticipated that 17.3.9 will be the final release in the
+{{< alert type="info" title="Note" >}}
+It is anticipated that 17.3.9 will be the final release in the
 17.3 series. Users of 17.3 are encouraged to migrate to the 18.0 series
 in order to obtain future fixes.
+{{< /alert >}}

@@ -11,6 +11,8 @@ from the 10.2 and 10.3 branches, respectively."
 10.3.1](/relnotes/10.3.1.html) are released. These are bug-fix releases
 from the 10.2 and 10.3 branches, respectively.
 
-NOTE: It is anticipated that 10.2.9 will be the final release in the
+{{< alert type="info" title="Note" >}}
+It is anticipated that 10.2.9 will be the final release in the
 10.2 series. Users of 10.2 are encouraged to migrate to the 10.3 series
 in order to obtain future fixes.
+{{< /alert >}}

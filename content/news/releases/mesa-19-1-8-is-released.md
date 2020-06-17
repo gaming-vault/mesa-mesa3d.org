@@ -9,6 +9,8 @@ release."
 [Mesa 19.1.8](/relnotes/19.1.8.html) is released. This is a bug-fix
 release.
 
-NOTE: It is anticipated that 19.1.8 will be the final release in the
+{{< alert type="info" title="Note" >}}
+It is anticipated that 19.1.8 will be the final release in the
 19.1 series. Users of 19.1 are encouraged to migrate to the 19.2 series
 in order to obtain future fixes.
+{{< /alert >}}

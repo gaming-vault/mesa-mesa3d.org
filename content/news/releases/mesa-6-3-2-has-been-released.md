@@ -7,7 +7,9 @@ summary:  "Mesa 6.3.2 has been released."
 ---
 Mesa 6.3.2 has been released.
 
-Note: there was no public release of version 6.3.1.
+{{< alert type="info" title="Note" >}}
+there was no public release of version 6.3.1.
+{{< /alert >}}
 
 [Changes in version 6.3.1](versions.html#6.3.2)
 
