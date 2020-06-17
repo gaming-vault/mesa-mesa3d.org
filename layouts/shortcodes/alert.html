@@ -1,0 +1,7 @@
+<div class="alert {{ with .Get "type" }} alert-{{ . }}{{ end }}">
+  {{ with .Get "title"}}
+  <h5>{{ . }}</h5>
+  {{ end }}
+
+  {{ .Inner | .Page.RenderString }}
+</div>
