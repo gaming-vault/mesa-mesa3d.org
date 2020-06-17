@@ -3,11 +3,11 @@ title:    "Mesa 6.3.2 has been released"
 date:     2005-08-19 00:00:00
 category: releases
 tags:     []
-summary:  "Mesa 6.3.2 has been released. Note: there was no public release of
-version 6.3.1."
+summary:  "Mesa 6.3.2 has been released."
 ---
-Mesa 6.3.2 has been released. Note: there was no public release of
-version 6.3.1.
+Mesa 6.3.2 has been released.
+
+Note: there was no public release of version 6.3.1.
 
 [Changes in version 6.3.1](versions.html#6.3.2)
 
