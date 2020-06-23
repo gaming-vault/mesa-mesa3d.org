@@ -3,10 +3,10 @@ title:    "Mesa 18.2.8 is released"
 date:     2018-12-27 00:00:00
 category: releases
 tags:     []
-summary:  "[Mesa 18.2.8](/relnotes/18.2.8.html) is released. This is a bug-fix
+summary:  "[Mesa 18.2.8](https://docs.mesa3d.org/relnotes/18.2.8.html) is released. This is a bug-fix
 release."
 ---
-[Mesa 18.2.8](/relnotes/18.2.8.html) is released. This is a bug-fix
+[Mesa 18.2.8](https://docs.mesa3d.org/relnotes/18.2.8.html) is released. This is a bug-fix
 release.
 
 {{< alert type="info" title="Note" >}}

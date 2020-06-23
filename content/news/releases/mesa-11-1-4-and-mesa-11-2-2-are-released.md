@@ -3,12 +3,12 @@ title:    "Mesa 11.1.4 and Mesa 11.2.2 are released"
 date:     2016-05-09 00:00:00
 category: releases
 tags:     []
-summary:  "[Mesa 11.1.4](/relnotes/11.1.4.html) and [Mesa
-11.2.2](/relnotes/11.2.2.html) are released. These are bug-fix releases
+summary:  "[Mesa 11.1.4](https://docs.mesa3d.org/relnotes/11.1.4.html) and [Mesa
+11.2.2](https://docs.mesa3d.org/relnotes/11.2.2.html) are released. These are bug-fix releases
 from the 11.1 and 11.2 branches, respectively."
 ---
-[Mesa 11.1.4](/relnotes/11.1.4.html) and [Mesa
-11.2.2](/relnotes/11.2.2.html) are released. These are bug-fix releases
+[Mesa 11.1.4](https://docs.mesa3d.org/relnotes/11.1.4.html) and [Mesa
+11.2.2](https://docs.mesa3d.org/relnotes/11.2.2.html) are released. These are bug-fix releases
 from the 11.1 and 11.2 branches, respectively.
 
 {{< alert type="info" title="Note" >}}

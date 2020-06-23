@@ -3,10 +3,10 @@ title:    "Mesa 17.2.8 is released"
 date:     2017-12-22 00:00:00
 category: releases
 tags:     []
-summary:  "[Mesa 17.2.8](/relnotes/17.2.8.html) is released. This is a bug-fix
+summary:  "[Mesa 17.2.8](https://docs.mesa3d.org/relnotes/17.2.8.html) is released. This is a bug-fix
 release."
 ---
-[Mesa 17.2.8](/relnotes/17.2.8.html) is released. This is a bug-fix
+[Mesa 17.2.8](https://docs.mesa3d.org/relnotes/17.2.8.html) is released. This is a bug-fix
 release.
 
 {{< alert type="info" title="Note" >}}

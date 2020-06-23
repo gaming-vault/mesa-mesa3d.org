@@ -3,10 +3,10 @@ title:    "Mesa 10.0.5 is released"
 date:     2014-04-18 00:00:00
 category: releases
 tags:     []
-summary:  "[Mesa 10.0.5](/relnotes/10.0.5.html) is released. This is a bug-fix
+summary:  "[Mesa 10.0.5](https://docs.mesa3d.org/relnotes/10.0.5.html) is released. This is a bug-fix
 release."
 ---
-[Mesa 10.0.5](/relnotes/10.0.5.html) is released. This is a bug-fix
+[Mesa 10.0.5](https://docs.mesa3d.org/relnotes/10.0.5.html) is released. This is a bug-fix
 release.
 
 {{< alert type="info" title="Note" >}}

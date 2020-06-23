@@ -3,10 +3,10 @@ title:    "Mesa 19.0.7 is released"
 date:     2019-06-24 00:00:00
 category: releases
 tags:     []
-summary:  "[Mesa 19.0.7](/relnotes/19.0.7.html) is released. This is a bug-fix
+summary:  "[Mesa 19.0.7](https://docs.mesa3d.org/relnotes/19.0.7.html) is released. This is a bug-fix
 release."
 ---
-[Mesa 19.0.7](/relnotes/19.0.7.html) is released. This is a bug-fix
+[Mesa 19.0.7](https://docs.mesa3d.org/relnotes/19.0.7.html) is released. This is a bug-fix
 release.
 
 {{< alert type="info" title="Note" >}}
