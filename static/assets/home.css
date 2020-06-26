@@ -17,8 +17,11 @@
   }
 }
 
-.jumbotron {
+#jumbotron {
   flex-shrink: 0;
+  padding: 4rem 0;
+  margin-bottom: 2rem;
+  background-color: #e9ecef;
 }
 
 #jumbotron-content {
@@ -59,12 +62,12 @@ svg#gears {
   }
 }
 
-.jumbotron .cog {
+#jumbotron .cog {
   animation-play-state: paused;
 }
 
 @media (prefers-reduced-motion: no-preference) and (hover: hover) {
-  .jumbotron:hover .cog {
+  #jumbotron:hover .cog {
     animation-play-state: running;
   }
 }
