@@ -1,11 +1,11 @@
-[data-toggle="collapse"] > a > svg {
+[data-bs-toggle="collapse"] > a > svg {
   display: inline-block;
   float: right;
   width: 1em;
   height: 1em;
   transition: all 0.2s;
 }
-[data-toggle="collapse"].collapsed > a > svg {
+[data-bs-toggle="collapse"].collapsed > a > svg {
   transform: rotate(180deg);
 }
 
