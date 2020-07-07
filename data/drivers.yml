@@ -62,7 +62,7 @@
     of GPUs. It's reverse-engineered, community-developed driver, and
     is not endorsed by ARM.
 - name: LLVMPipe
-  docs_article: llvmpipe.html
+  docs_article: gallium/drivers/llvmpipe.html
   description: >-
     The LLVMPipe driver is a high-performance software renderer. It's
     useful for systems without a dedicated GPU, or in the process of
