@@ -32,7 +32,7 @@
     GPUs. It's a reverse-engineered, community-developed driver, and
     is not endorsed by Vivante.
 - name: Freedreno
-  external_url: https://github.com/freedreno
+  docs_article: gallium/drivers/freedreno.html
   description: >-
     The Freedreno driver supports the Qualcomm Adreno GPUs, from the
     A2xx series to the A6xx series. It's a reverse-engineered,
