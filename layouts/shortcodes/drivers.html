@@ -6,7 +6,7 @@
       {{ if .external_url }}
       <a href="{{ .external_url }}">More information&hellip;</a>
       {{ else if .docs_article }}
-      <a href="{{ .Site.DocsURL }}/{{ .docs_article }}">More information&hellip;</a>
+      <a href="{{ site.Params.DocsURL }}/{{ .docs_article }}">More information&hellip;</a>
       {{ end }}
     </p>
   </dd>
@@ -20,7 +20,7 @@
       {{ if .external_url }}
       <a href="{{ .external_url }}">More information&hellip;</a>
       {{ else if .docs_article }}
-      <a href="{{ .Site.DocsURL }}/{{ .docs_article }}">More information&hellip;</a>
+      <a href="{{ site.Params.DocsURL }}/{{ .docs_article }}">More information&hellip;</a>
       {{ end }}
     </p>
   </dd>
