@@ -4,28 +4,8 @@ Title: Home
 Weight: -10
 outputs:
 - html
+CustomCSS: /assets/home.css
 ---
-
-<style>
-  [data-toggle="collapse"] > a > svg {
-    display: inline-block;
-    float: right;
-    width: 1em;
-    height: 1em;
-    transition: all 0.2s;
-  }
-  [data-toggle="collapse"].collapsed > a > svg {
-    transform: rotate(180deg);
-  }
-
-  @media (min-width: 1200px) {
-    .collapse.open-on-xl {
-      display: block !important;
-      height: auto !important;
-      visibility: visible;
-    }
-  }
-</style>
 
 <h2 class="collapsed d-xl-none" data-toggle="collapse" data-target="#apis-collapse" aria-expanded="false" aria-controls="apis-collapse">
   <a role="button">
