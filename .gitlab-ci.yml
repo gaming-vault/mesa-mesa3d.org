@@ -6,14 +6,14 @@ variables:
 
 test:
   script:
-  - hugo --buildDrafts
+  - hugo --buildDrafts --buildFuture
   except:
   - master
 
 pages:
   script:
   - test -n "$PAGES_DEPLOY_URL" || PAGES_DEPLOY_URL="$CI_PAGES_URL"
-  - hugo --baseURL="$PAGES_DEPLOY_URL"
+  - hugo --baseURL="$PAGES_DEPLOY_URL" --buildFuture
   artifacts:
     paths:
     - public
