@@ -16,7 +16,7 @@ arrival of mobile devices on the internet, things were overdue for a refresh.
 Don't worry, no content has been lost. The site has been split in two, with a
 modern new homepage and news-archive built with Hugo and Bootstrap. The
 content from the old site was mostly documentation and has been migrated to
-http://docs.mesa3d.org/, where it has been cleaned up and modernized using
+<http://docs.mesa3d.org/>, where it has been cleaned up and modernized using
 Sphinx.
 
 Extra emphasis has been put on ease of contributions to both the documentation
