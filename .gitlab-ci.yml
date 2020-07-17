@@ -4,7 +4,7 @@ image: registry.gitlab.com/pages/hugo:latest
 test:
   script:
   - BASE_URL="https://$CI_PROJECT_NAMESPACE.$CI_PAGES_DOMAIN/-/$CI_PROJECT_NAME/-/jobs/$CI_JOB_ID/artifacts/public/"
-  - hugo --buildDrafts --buildFuture --baseURL=$BASE_URL
+  - HUGO_UGLYURLS=true hugo --buildDrafts --buildFuture --baseURL=$BASE_URL
   artifacts:
     expose_as: 'Preview changes'
     paths:
