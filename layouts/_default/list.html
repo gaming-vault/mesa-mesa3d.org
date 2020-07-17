@@ -4,6 +4,7 @@
 {{ $pages := .Paginator.Pages }}
 {{ range $pages.ByPublishDate.Reverse }}
   <h2>{{ .Title }}</h2>
+  <p class="text-muted">{{ .PublishDate.Format "January 2, 2006" }}</p>
 
   <div class="mb-3">{{ .Summary }}</div>
 

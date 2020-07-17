@@ -1,0 +1,10 @@
+{{- define "main" -}}
+<main class="container pt-3">
+
+<h1>{{ .Title | markdownify }}</h1>
+<p class="text-muted">{{ .PublishDate.Format "January 2, 2006" }}</p>
+
+{{ .Content }}
+
+</main>
+{{- end -}}
