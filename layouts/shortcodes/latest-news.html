@@ -3,7 +3,7 @@
 {{ $newsPages := where .Site.RegularPages "Type" "news" }}
 {{ range first 3 $newsPages.ByPublishDate.Reverse }}
 <h3>{{ .Title }}</h3>
-<p class="text-muted">{{ .PublishDate.Format "January 2, 2006" }}</p>
+<p class="text-muted"><time datetime="{{ .PublishDate.Format "2006-01-02" }}">{{ .PublishDate.Format "January 2, 2006" }}</time></p>
 
 <div class="mb-3">{{ .Summary }}</div>
 
