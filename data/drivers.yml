@@ -89,6 +89,7 @@
     host for virtual machines. It uses OpenGL or OpenGL ES on the host
     to accelerate rendering.
 - name: Zink
+  docs_article: gallium/drivers/zink.html
   description: >-
     The Zink driver is a Gallium driver that emits Vulkan API calls instead of
     targeting a specific GPU architecture. This can be used to get full desktop
