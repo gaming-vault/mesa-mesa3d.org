@@ -1,6 +1,9 @@
 {{- define "main" -}}
 <main class="container pt-3">
 
+<h1>News</h1>
+<hr>
+
 {{ $pages := .Paginator.Pages }}
 {{ range $pages.ByPublishDate.Reverse }}
   <h2>{{ .Title }}</h2>
