@@ -25,4 +25,4 @@ This website consist of three parts:
    releases of Mesa3D. This hosts the tarballs of all Mesa3D releases.
 
 If you want to do changes to either of the first two sites, please submit a
-pull-request to the respective repository.
+merge-request to the respective repository.
