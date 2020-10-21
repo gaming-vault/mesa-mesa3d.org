@@ -19,7 +19,7 @@
     found in the Raspberry Pi 4. It's officially supported by
     Broadcom, and is the official Linux driver for the hardware.
 - name: Broadcom VC4
-  external_url: https://github.com/anholt/mesa/wiki/VC4
+  docs_article: drivers/vc4.html
   description: >-
     The VC4 driver supports Broadcom's VC4 GPU, which is found among
     other other things in most of the Raspberry Pis. It's officially
