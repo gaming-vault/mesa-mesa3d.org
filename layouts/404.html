@@ -1,5 +1,5 @@
 {{ define "main"}}
-<main class="container my-3">
+<main class="container my-3 text-light">
   <div class="text-center">
     <h1 class="display-2">404</h1>
     <p class="lead">Page not found :(</p>
@@ -15,4 +15,9 @@
     believe this is a mistake.
   </div>
 </main>
+<div class="position-fixed w-100 user-select-none" style="background-color: #111; z-index:-1">
+  <pre style="color: #444">
+    {{readFile "/layouts/404-panic.txt"}}
+  </pre>
+</div>
 {{ end }}
