@@ -8,6 +8,7 @@
     <title>{{ with .Title }}{{ . }} | {{ end }}{{ .Site.Title }}</title>
 
     <link rel="icon" href="{{ "/favicon.ico" | relURL }}">
+    <link rel="canonical" href="{{ .Permalink }}" />
 
     {{ with .Params.CustomCSS }} <link rel="stylesheet" href="{{ . | relURL }}"> {{ end }}
 
