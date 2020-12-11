@@ -3,16 +3,7 @@
 The front-page and news-archive of Mesa3D.org, the open source
 implementations of OpenGL, OpenGL ES, Vulkan, OpenCL, and more.
 
-## Structure
-
-The Mesa3D.org website consists of three distinct sites:
-
-- <http://www.mesa3d.org>: The front-page and news-archive of the
-  project. This is the site in this repository.
-- <https://docs.mesa3d.org>: The technical documentation of the project.
-  The source code for this site lives in the docs folder of the [main mesa
-  repository](https://gitlab.freedesktop.org/mesa/mesa).
-- <https://archive.mesa3d.org>: This is the file-archive for old releases.
+You can read more about the website itsef [here](./content/website.md).
 
 ## Contributing
 
