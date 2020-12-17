@@ -3,11 +3,11 @@
 The front-page and news-archive of Mesa3D.org, the open source
 implementations of OpenGL, OpenGL ES, Vulkan, OpenCL, and more.
 
-You can read more about the website itsef [here](./content/website.md).
+You can read more about the website itself [here](./content/website.md).
 
 ## Contributing
 
-This website is build using [Hugo](https://gohugo.io/), and can be built
+This website is built using [Hugo](https://gohugo.io/), and can be built
 locally by following the instructions below.
 
 The site is hosted by Freedesktop.org, on their [GitLab
