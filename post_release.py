@@ -54,6 +54,9 @@ def main() -> None:
     parser.add_argument('version', help='The released version.')
     args = parser.parse_args()
 
+    if len(args.version.split('.')) != 3:
+        parser.error(f'Version must be a 3 part version, ie, "25.0.0", not "{args.version}"')
+
     # Don't post release candidates to the homepage
     if 'rc' in args.version:
         return
