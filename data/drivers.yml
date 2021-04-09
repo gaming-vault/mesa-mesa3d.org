@@ -95,3 +95,11 @@
     The Zink driver is a Gallium driver that emits Vulkan API calls instead of
     targeting a specific GPU architecture. This can be used to get full desktop
     OpenGL support on devices that only support Vulkan.
+- name: Microsoft D3D12
+  docs_article: drivers/d3d12.html
+  description: >-
+    The D3D12 driver is a Gallium driver that emits D3D12 API calls instead of
+    targeting a specific GPU architecture, similar to what Zink does. This can
+    be used to get full desktop OpenGL support on devices that only support
+    D3D12, as well as providing hardware acceleration for applications running
+    under WSL.
