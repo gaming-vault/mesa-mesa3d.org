@@ -113,6 +113,11 @@
       useful for systems without a dedicated GPU, or in the process of
       bringing up a platform. It uses LLVM as a code-generator to
       dynamically compile efficient machine code for the CPU.
+  - name: OpenSWR
+    docs_article: drivers/openswr.html
+    description: >-
+      The OpenSWR driver is a high performance, highly scalable software
+      renderer targeted towards visualization workloads.
 - category: Legacy Hardware
   note: >-
     Due to the age of the hardware, these drivers are no longer very
