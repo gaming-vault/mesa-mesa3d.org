@@ -21,6 +21,10 @@
       The V3D OpenGL driver supports Broadcom's VC5 and later GPUs, which
       is found in the Raspberry Pi 4. It's officially supported by
       Broadcom, and is the official Linux driver for the hardware.
+  - name: Broadcom V3DV
+    description: >-
+      The V3DV Vulkan driver supports Broadcom's VC5 and later GPUs,
+      similar to the V3D driver.
   - name: Broadcom VC4
     docs_article: drivers/vc4.html
     description: >-
