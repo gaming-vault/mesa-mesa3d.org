@@ -90,7 +90,7 @@
   - name: VirGL
     external_url: https://virgil3d.github.io/
     description: >-
-      The VirGL driver is a virtual GPU driver for sharing a GPU with a
+      The VirGL driver is a virtual OpenGL GPU driver for sharing a GPU with a
       host for virtual machines. It uses OpenGL or OpenGL ES on the host
       to accelerate rendering.
   - name: Zink
