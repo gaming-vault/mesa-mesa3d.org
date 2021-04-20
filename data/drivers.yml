@@ -118,6 +118,11 @@
     description: >-
       The OpenSWR driver is a high performance, highly scalable software
       renderer targeted towards visualization workloads.
+  - name: Softpipe
+    description: >-
+      The Softpipe driver is a reference software rasterizer; it's slow but
+      accurate. It's mostly useful for testing, and on systems that lacks
+      support for LLVM.
 - category: Legacy Hardware
   note: >-
     Due to the age of the hardware, these drivers are no longer very
