@@ -87,6 +87,11 @@
       targeting a specific GPU architecture. This can be used to get full desktop
       OpenGL support on devices that only support D3D12, as well as providing
       hardware acceleration for applications running under WSL.
+  - name: Venus
+    description: >-
+      The Venus driver is a virtual Vulkan GPU driver for sharing a GPU with a
+      host for virtual machines. It uses Vulkan on the host to accelerate
+      rendering.
   - name: VirGL
     external_url: https://virgil3d.github.io/
     description: >-
