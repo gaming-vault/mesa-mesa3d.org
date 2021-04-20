@@ -80,6 +80,13 @@
       driver, and is not endorsed by ARM.
 - category: Layered Drivers
   drivers:
+  - name: Microsoft D3D12
+    docs_article: drivers/d3d12.html
+    description: >-
+      The D3D12 driver is a Gallium driver that emits D3D12 API calls instead of
+      targeting a specific GPU architecture. This can be used to get full desktop
+      OpenGL support on devices that only support D3D12, as well as providing
+      hardware acceleration for applications running under WSL.
   - name: VirGL
     external_url: https://virgil3d.github.io/
     description: >-
@@ -92,13 +99,6 @@
       The Zink driver is a Gallium driver that emits Vulkan API calls instead of
       targeting a specific GPU architecture. This can be used to get full desktop
       OpenGL support on devices that only support Vulkan.
-  - name: Microsoft D3D12
-    docs_article: drivers/d3d12.html
-    description: >-
-      The D3D12 driver is a Gallium driver that emits D3D12 API calls instead of
-      targeting a specific GPU architecture. This can be used to get full desktop
-      OpenGL support on devices that only support D3D12, as well as providing
-      hardware acceleration for applications running under WSL.
 - category: Software rendering
   drivers:
   - name: LLVMPipe
