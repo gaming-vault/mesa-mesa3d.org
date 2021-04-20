@@ -7,12 +7,12 @@
       the hardware.
   - name: AMD RadeonSI
     description: >-
-      The RadeonSI driver supports AMD's Southern Island GPUs and later.
-      It's officially supported by AMD, and is one of two Linux drivers
-      for the hardware.
+      The RadeonSI OpenGL and OpenCL driver supports AMD's Southern Island
+      GPUs and later. It's officially supported by AMD, and is one of two
+      Linux drivers for the hardware.
   - name: AMD RADV
     description: >-
-      The AMD RADV driver supports AMD's Southern Island GPUs and
+      The AMD RADV Vulkan driver supports AMD's Southern Island GPUs and
       later. It's not officially supported by AMD, but it's based on
       public information provided by AMD.
   - name: Broadcom V3D
