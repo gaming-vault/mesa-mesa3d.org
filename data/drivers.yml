@@ -63,10 +63,10 @@
       officially supported by Intel and is their next-generation Linux
       OpenGL driver.
   - name: Lima
-    external_url: https://gitlab.freedesktop.org/lima
+    docs_article: drivers/lima.html
     description: >-
       Lima is a free and open source driver for the ARM Mali-4xx family
-      of GPUs. It's reverse-engineered, community-developed driver, and
+      of GPUs. It's a reverse-engineered, community-developed driver, and
       is not endorsed by ARM.
   - name: Nouveau
     external_url: https://nouveau.freedesktop.org/wiki/
@@ -80,7 +80,7 @@
     external_url: https://panfrost.freedesktop.org/
     description: >-
       Panfrost is a free and open source driver for the ARM Mali Midgard
-      and Bifrost GPUs. It's reverse-engineered, community-developed
+      and Bifrost GPUs. It's a reverse-engineered, community-developed
       driver, and is not endorsed by ARM.
 - category: Layered Drivers
   drivers:
