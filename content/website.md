@@ -18,7 +18,7 @@ This website consist of three parts:
 
    It's maintained as a set of [Sphinx](https://www.sphinx-doc.org/)
    documentation, and it's source code can be found in the
-   [`doc/` folder](https://gitlab.freedesktop.org/mesa/mesa/-/tree/master/docs)
+   [`doc/` folder](https://gitlab.freedesktop.org/mesa/mesa/-/tree/main/docs)
    of the [main mesa repository](https://gitlab.freedesktop.org/mesa/mesa/).
 
 3. [archive.mesa3d.org](https://archive.mesa3d.org/): This is the archive of
