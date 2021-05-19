@@ -30,12 +30,10 @@
       </div>
 
       <div class="col">
-        <ul class="list-unstyled">
-          <li class="text-muted pb-2">Hosted by <a class="text-muted" href="https://www.freedesktop.org/">Freedesktop.org</a></li>
-          {{ if .Page.Path }}
-          <li><a class="text-muted" href="{{ .Site.Params.GitLabURL }}/-/blob/main/content/{{ .Page.Path }}">Edit this page</a></li>
-          {{ end }}
-        </ul>
+        <p class="text-muted">Hosted by <a class="text-muted" href="https://www.freedesktop.org/">Freedesktop.org</a></p>
+        {{ if .Page.Path }}
+        <p><a class="text-muted" href="{{ .Site.Params.GitLabURL }}/-/blob/main/content/{{ .Page.Path }}">Edit this page</a></p>
+        {{ end }}
       </div>
 
     </div>
