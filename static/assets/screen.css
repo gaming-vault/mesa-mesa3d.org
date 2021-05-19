@@ -5,3 +5,7 @@
 footer {
   flex: 1;
 }
+
+footer a:any-link {
+  color: inherit;
+}
