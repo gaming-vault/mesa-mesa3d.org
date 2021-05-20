@@ -19,9 +19,15 @@
 
 #jumbotron {
   flex-shrink: 0;
-  padding: 4rem 0;
-  margin-bottom: 2rem;
+  padding: 2rem 0;
+  margin-bottom: 1rem;
   background-color: #e9ecef;
+}
+
+@media (min-width: 576px) {
+  #jumbotron {
+    padding: 4rem 0;
+  }
 }
 
 #jumbotron-content {
