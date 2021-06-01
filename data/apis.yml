@@ -41,9 +41,9 @@
           provides an interface to video decode acceleration and
           presentation hardware present in modern GPUs.
   url: https://www.freedesktop.org/wiki/Software/VDPAU/
-- name: VA API
+- name: VA-API
   body: >-
-          VA API is an open-source library and API specification, which
+          VA-API is an open-source library and API specification, which
           provides access to graphics hardware acceleration capabilities
           for video processing.
   url: https://freedesktop.org/wiki/Software/vaapi/
