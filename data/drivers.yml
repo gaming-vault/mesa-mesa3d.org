@@ -91,6 +91,12 @@
       targeting a specific GPU architecture. This can be used to get full desktop
       OpenGL support on devices that only support D3D12, as well as providing
       hardware acceleration for applications running under WSL.
+  - name: VMware SVGA3D
+    docs_article: drivers/svga3d.html
+    description: >-
+      The SVGA3D driver gives a Linux virtual machine access to the host GPU
+      for hardware-accellerated 3D when running either on VMware hypervisors
+      (Workstation, Fusion, and ESX). It's officially supported by VMware.
   - name: Venus
     description: >-
       The Venus driver is a virtual Vulkan GPU driver for sharing a GPU with a
