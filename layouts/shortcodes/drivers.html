@@ -1,14 +1,15 @@
 <div class="pt-3 collapse" id="drivers-collapse">
   {{ range $.Site.Data.drivers }}
   <h3>{{ .category }}</h3>
-  <dl>
-    {{ with .note }}
-    <div class="alert alert-info">
-      <h5>Note</h5>
-      <p>{{ . }}</p>
-    </div>
-    {{ end }}
 
+  {{ with .note }}
+  <div class="alert alert-info">
+    <h5>Note</h5>
+    <p>{{ . }}</p>
+  </div>
+  {{ end }}
+
+  <dl>
     {{ range .drivers }}
     <dt>{{ .name }}</dt>
     <dd>
