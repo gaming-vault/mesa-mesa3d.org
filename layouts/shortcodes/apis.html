@@ -1,14 +1,14 @@
 <div class="collapse open-on-xl" id="apis-collapse">
   <div class="row pt-3">
     {{ range $.Site.Data.apis }}
-    <div class="col-12 col-md-6 col-xl-4 pb-3">
+    <div class="col-12 col-md-6 col-xl-4 pb-3 d-flex flex-column">
       {{ if .logo }}
-      <img class="img-fluid" style="height: 3.5rem" src="{{ printf "/assets/apis/%s" .logo | relURL }}" alt="{{ .name }}">
+      <img class="img-fluid align-self-start" style="height: 3.5rem" src="{{ printf "/assets/apis/%s" .logo | relURL }}" alt="{{ .name }}">
       {{ else }}
       <h3>{{ .name }}</h3>
       {{ end }}
       <p>{{ .body }}</p>
-      <p><a class="btn btn-secondary" href="{{ .url }}" role="button">Read more »</a></p>
+      <p class="mt-auto"><a class="btn btn-secondary" href="{{ .url }}" role="button">Read more »</a></p>
     </div>
     {{ end }}
   </div>
