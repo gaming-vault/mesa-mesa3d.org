@@ -8,7 +8,7 @@ disableKinds:
 params:
   DocsURL: https://docs.mesa3d.org
   GitLabURL: https://gitlab.freedesktop.org/mesa/mesa3d.org
-  LatestVersion: 21.2.5
+  LatestVersion: 21.3.0
 
 menu:
   main:
