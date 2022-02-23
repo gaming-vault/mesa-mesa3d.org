@@ -2,7 +2,7 @@
 
 import argparse
 import datetime
-from distutils.version import StrictVersion
+from pkg_resources import parse_version
 import fileinput
 import pathlib
 import subprocess
@@ -16,7 +16,7 @@ def update_version(version: str) -> None:
             if 'LatestVersion:' in line:
                 # Avoid overwriting 20.1.0 when releasing 20.0.8
                 old_version = line.split(':')[1].strip()
-                if StrictVersion(old_version) < StrictVersion(version):
+                if parse_version(old_version) < parse_version(version):
                     return f'  LatestVersion: {version}\n'
             return line
         for line in f:
