@@ -45,7 +45,7 @@
       A2xx series to the A6xx series. It's a reverse-engineered,
       community-developed driver, and is not endorsed by Qualcomm.
   - name: Intel ANV
-    external_url: https://01.org/linuxgraphics/community/mesa
+    docs_article: drivers/anv.html
     description: >-
       The ANV vulkan driver supports Intel's Gen 7 hardware and later.
       It's officially supported by Intel and is their official Vulkan
