@@ -1,11 +1,13 @@
 - category: Hardware
   drivers:
   - name: AMD R600
+    external_url: https://www.x.org/wiki/RadeonFeature/
     description: >-
       The R600 driver supports AMD's Radeon HD 2000 GPU series. It's
       officially supported by AMD, and is one of two Linux drivers for
       the hardware.
   - name: AMD RadeonSI
+    external_url: https://www.x.org/wiki/RadeonFeature/
     description: >-
       The RadeonSI OpenGL and OpenCL driver supports AMD's Southern Island
       GPUs and later. It's officially supported by AMD, and is one of two
