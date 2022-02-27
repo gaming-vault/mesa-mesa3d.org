@@ -104,7 +104,7 @@
       host for virtual machines. It uses Vulkan on the host to accelerate
       rendering.
   - name: VirGL
-    external_url: https://virgil3d.github.io/
+    docs_article: drivers/virgl.html
     description: >-
       The VirGL driver is a virtual OpenGL GPU driver for sharing a GPU with a
       host for virtual machines. It uses OpenGL or OpenGL ES on the host
