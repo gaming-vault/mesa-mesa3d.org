@@ -31,8 +31,8 @@
 
       <div class="col-12 col-lg-3">
         <p>Hosted by <a href="https://www.freedesktop.org/">Freedesktop.org</a></p>
-        {{ if .Page.Path }}
-        <p><a href="{{ .Site.Params.GitLabURL }}/-/blob/main/content/{{ .Page.Path }}">Edit this page</a></p>
+        {{ if .Page.File }}
+        <p><a href="{{ .Site.Params.GitLabURL }}/-/blob/main/content/{{ .Page.File.Path }}">Edit this page</a></p>
         {{ end }}
       </div>
 
