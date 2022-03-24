@@ -13,6 +13,7 @@
       GPUs and later. It's officially supported by AMD, and is one of two
       Linux drivers for the hardware.
   - name: AMD RADV
+    docs_article: drivers/radv.html
     description: >-
       The AMD RADV Vulkan driver supports AMD's Southern Island GPUs and
       later. It's not officially supported by AMD, but it's based on
