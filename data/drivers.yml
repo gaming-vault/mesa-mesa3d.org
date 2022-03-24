@@ -15,9 +15,9 @@
   - name: AMD RADV
     docs_article: drivers/radv.html
     description: >-
-      The AMD RADV Vulkan driver supports AMD's Southern Island GPUs and
-      later. It's not officially supported by AMD, but it's based on
-      public information provided by AMD.
+      The AMD RADV Vulkan driver supports AMD's GCN and RDNA GPUs. It's
+      not officially supported by AMD, but it's based on public
+      information provided by AMD.
   - name: Broadcom V3D
     docs_article: drivers/v3d.html
     description: >-
