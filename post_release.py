@@ -6,6 +6,7 @@ from pkg_resources import parse_version
 import fileinput
 import pathlib
 import subprocess
+import textwrap
 
 
 def update_version(version: str) -> None:
@@ -32,13 +33,15 @@ def post_news(version: str) -> None:
     now = datetime.datetime.now()
 
     with open(p, 'w') as f:
-        f.write('---\n')
-        f.write(f'title:    "Mesa {version} is released"\n')
-        f.write(f'date:     {now.strftime("%Y-%m-%d %H:%M:%S")}\n')
-        f.write('category: releases\n')
-        f.write('tags:     []\n')
-        f.write('---\n')
-        f.write(f'[Mesa {version}](https://docs.mesa3d.org/relnotes/{version}.html) is released. ')
+        f.write(textwrap.dedent(f'''\
+            ---
+            title:    "Mesa {version} is released"
+            date:     {now.strftime("%Y-%m-%d %H:%M:%S")}
+            category: releases
+            tags:     []
+            ---
+            [Mesa {version}](https://docs.mesa3d.org/relnotes/{version}.html) is released.
+        ''')
         if version.endswith('.0'):
             f.write('This is a new development release. ')
             f.write('See the release notes for more information about this release.')
