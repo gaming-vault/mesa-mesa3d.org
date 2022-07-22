@@ -39,6 +39,17 @@
   text-shadow: 0 0 5px #f8f9fa;
 }
 
+#versions {
+  font-size: small;
+  margin-top: 1rem;
+  list-style: none;
+  padding-left: 0;
+}
+
+#versions a:any-link {
+  color: inherit;
+}
+
 #gears-container {
   position: absolute;
   top: 0;

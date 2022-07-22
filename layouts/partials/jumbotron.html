@@ -10,6 +10,12 @@
           <a href="https://www.khronos.org/opencl/">OpenCL</a>, and more!
         </p>
         <a class="btn btn-primary btn-lg" href="{{ .Site.Params.DocsURL }}/index.html" role="button">Read more »</a>
+        <p id="versions" class="text-muted">
+          Current release:
+          <a class="navbar-text" href="{{ .Site.Params.DocsURL }}/relnotes/{{ .Site.Params.LatestVersion }}.html">
+            {{ .Site.Params.LatestVersion }}
+          </a>
+        </p>
       </div>
       <div id="gears-container">
         {{ partial "gears.svg" . }}
