@@ -11,14 +11,15 @@ import textwrap
 
 def update_version(version: str) -> None:
     p = pathlib.Path('config.yml')
+    tag = 'AmberVersion' if version.startswith('21.3') else 'LatestVersion'
 
     with fileinput.input(p, inplace=True) as f:
-        def replace_version(line: str) -> str:
-            if 'LatestVersion:' in line:
+        def replace_version(line: str, tag: str) -> str:
+            if f'{tag}:' in line:
                 # Avoid overwriting 20.1.0 when releasing 20.0.8
                 old_version = line.split(':')[1].strip()
                 if parse_version(old_version) < parse_version(version):
-                    return f'  LatestVersion: {version}\n'
+                    return f'  {tag}: {version}\n'
             return line
         for line in f:
             print(replace_version(line).rstrip())
