@@ -20,4 +20,5 @@ footer h6 {
 
 footer a:any-link {
   color: inherit;
+  text-decoration: none;
 }
