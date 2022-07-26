@@ -54,12 +54,6 @@
       The ANV vulkan driver supports Intel's Gen 7 hardware and later.
       It's officially supported by Intel and is their official Vulkan
       driver for Linux.
-  - name: Intel i965
-    external_url: https://01.org/linuxgraphics/community/mesa
-    description: >-
-      The i965 driver supports Intel's Gen 4 hardware and later. It's
-      officially supported by Intel and is their default OpenGL driver
-      for Linux.
   - name: Intel Iris
     external_url: https://01.org/linuxgraphics/community/mesa
     description: >-
@@ -69,8 +63,8 @@
   - name: Intel Crocus
     description: >-
       The Crocus driver supports Intel's Gen 7 hardware and earlier.
-      It's based on Iris and the i965 driver, but is not officially
-      supported or endorsed by Intel.
+      It's based on Iris and the former i965 driver, but is not
+      officially supported or endorsed by Intel.
   - name: Lima
     docs_article: drivers/lima.html
     description: >-
@@ -138,10 +132,11 @@
       The Softpipe driver is a reference software rasterizer; it's slow but
       accurate. It's mostly useful for testing, and on systems that lacks
       support for LLVM.
-- category: Legacy Hardware
+- category: Legacy drivers
   note: >-
-    Due to the age of the hardware, these drivers are no longer very
-    actively developed, and they are entirely community maintained.
+    Several drivers has been removed from the main branch, and now live on
+    in the "Amber" branch where they are community maintained and only
+    receive critical fixes.
   drivers:
   - name: AMD R200
     description: >-
@@ -153,3 +148,12 @@
     description: >-
       The i915 driver supports Intel's GMA 916G as well as the i830,
       i845 and i865 integrated GPU series.
+  - name: Intel i965
+    description: >-
+      The i965 driver supports Intel's Gen 4 hardware and later. It's
+      used to be officially supported by Intel, but these days you should
+      be using Iris or Crocus instead.
+  - name: OpenSWR
+    description: >-
+      The OpenSWR driver is a high performance, highly scalable software
+      renderer targeted towards visualization workloads.
