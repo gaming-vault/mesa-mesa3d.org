@@ -10,12 +10,13 @@ hr {
   border-top: 1px solid rgba(0,0,0,.1) !important;
 }
 
-footer {
-  flex: 1;
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-weight: 600 !important;
 }
 
-footer h6 {
-  font-weight: 600;
+footer {
+  flex: 1;
 }
 
 footer a:any-link {
