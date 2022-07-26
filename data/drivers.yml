@@ -66,6 +66,11 @@
       The Iris driver supports Intel's Gen 8 hardware and later. It's
       officially supported by Intel and is their next-generation Linux
       OpenGL driver.
+  - name: Intel Crocus
+    description: >-
+      The Crocus driver supports Intel's Gen 7 hardware and earlier.
+      It's based on Iris and the i965 driver, but is not officially
+      supported or endorsed by Intel.
   - name: Lima
     docs_article: drivers/lima.html
     description: >-
