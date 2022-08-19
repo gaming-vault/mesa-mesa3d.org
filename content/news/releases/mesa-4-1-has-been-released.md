@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 4.1 has been released"
-date:     2002-10-29 00:00:00
+date:     2002-10-29
 category: releases
 tags:     []
 summary:  "Mesa 4.1 has been released. This is a new development release. For a

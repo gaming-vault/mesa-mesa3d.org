@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 6.3.2 has been released"
-date:     2005-08-19 00:00:00
+date:     2005-08-19
 category: releases
 tags:     []
 summary:  "Mesa 6.3.2 has been released."

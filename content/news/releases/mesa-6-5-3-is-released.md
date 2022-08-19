@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 6.5.3 is released"
-date:     2007-04-27 00:00:00
+date:     2007-04-27
 category: releases
 tags:     []
 ---

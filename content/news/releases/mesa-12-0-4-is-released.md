@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 12.0.4 is released"
-date:     2016-11-10 00:00:00
+date:     2016-11-10
 category: releases
 tags:     []
 ---

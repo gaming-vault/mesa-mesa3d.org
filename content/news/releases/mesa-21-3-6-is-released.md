@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 21.3.6 is released"
-date:     2022-02-09 20:42:55
+date:     2022-02-09
 category: releases
 tags:     []
 ---

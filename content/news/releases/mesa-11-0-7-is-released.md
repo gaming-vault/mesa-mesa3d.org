@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 11.0.7 is released"
-date:     2015-12-09 00:00:00
+date:     2015-12-09
 category: releases
 tags:     []
 summary:  "[Mesa 11.0.7](https://docs.mesa3d.org/relnotes/11.0.7.html) is released. This is a bug-fix

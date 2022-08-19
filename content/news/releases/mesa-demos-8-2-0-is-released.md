@@ -1,6 +1,6 @@
 ---
 title:    "Mesa demos 8.2.0 is released"
-date:     2014-07-05 00:00:00
+date:     2014-07-05
 category: releases
 tags:     [mesa-demos]
 ---

@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 9.1.3 is released"
-date:     2013-05-21 00:00:00
+date:     2013-05-21
 category: releases
 tags:     []
 ---

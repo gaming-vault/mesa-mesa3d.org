@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 12.0.1 is released"
-date:     2016-07-08 00:00:00
+date:     2016-07-08
 category: releases
 tags:     []
 summary:  "[Mesa 12.0.1](https://docs.mesa3d.org/relnotes/12.0.1.html) is released. This is a bug-fix

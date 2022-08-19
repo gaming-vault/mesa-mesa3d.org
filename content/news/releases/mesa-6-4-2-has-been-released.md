@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 6.4.2 has been released"
-date:     2006-02-02 00:00:00
+date:     2006-02-02
 category: releases
 tags:     []
 ---

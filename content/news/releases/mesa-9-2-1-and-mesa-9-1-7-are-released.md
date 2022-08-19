@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 9.2.1 and Mesa 9.1.7 are released"
-date:     2013-10-04 00:00:00
+date:     2013-10-04
 category: releases
 tags:     []
 ---

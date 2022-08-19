@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 6.2.1 has been released"
-date:     2004-12-09 00:00:00
+date:     2004-12-09
 category: releases
 tags:     []
 summary:  "Mesa 6.2.1 has been released. This is a stable release which just fixes

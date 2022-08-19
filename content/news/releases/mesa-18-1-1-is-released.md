@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 18.1.1 is released"
-date:     2018-06-01 00:00:00
+date:     2018-06-01
 category: releases
 tags:     []
 ---

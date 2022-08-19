@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 10.3 is released"
-date:     2014-09-19 00:00:00
+date:     2014-09-19
 category: releases
 tags:     []
 summary:  "[Mesa 10.3](https://docs.mesa3d.org/relnotes/10.3.html) is released. This is a new development

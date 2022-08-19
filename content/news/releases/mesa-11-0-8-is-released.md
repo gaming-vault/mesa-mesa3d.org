@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 11.0.8 is released"
-date:     2015-12-21 00:00:00
+date:     2015-12-21
 category: releases
 tags:     []
 ---

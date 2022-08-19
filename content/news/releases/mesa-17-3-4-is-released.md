@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 17.3.4 is released"
-date:     2018-02-15 00:00:00
+date:     2018-02-15
 category: releases
 tags:     []
 ---

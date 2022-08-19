@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 7.9.0-rc1 is released"
-date:     2010-09-27 00:00:00
+date:     2010-09-27
 category: releases
 tags:     []
 ---

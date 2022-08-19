@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 3.4.1 has been released"
-date:     2001-02-14 00:00:00
+date:     2001-02-14
 category: releases
 tags:     []
 summary:  "Mesa 3.4.1 has been released. Here's what's new:"

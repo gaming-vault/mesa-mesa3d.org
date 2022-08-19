@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 7.10.3 is released"
-date:     2011-06-13 00:00:00
+date:     2011-06-13
 category: releases
 tags:     []
 ---

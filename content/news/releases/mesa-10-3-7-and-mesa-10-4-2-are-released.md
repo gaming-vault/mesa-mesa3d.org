@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 10.3.7 and Mesa 10.4.2 are released"
-date:     2015-01-12 00:00:00
+date:     2015-01-12
 category: releases
 tags:     []
 summary:  "[Mesa 10.3.7](https://docs.mesa3d.org/relnotes/10.3.7.html) and [Mesa

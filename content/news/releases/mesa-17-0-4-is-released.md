@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 17.0.4 is released"
-date:     2017-04-17 00:00:00
+date:     2017-04-17
 category: releases
 tags:     []
 ---

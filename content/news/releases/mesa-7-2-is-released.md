@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 7.2 is released"
-date:     2008-09-20 00:00:00
+date:     2008-09-20
 category: releases
 tags:     []
 ---

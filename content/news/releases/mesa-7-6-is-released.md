@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 7.6 is released"
-date:     2009-09-28 00:00:00
+date:     2009-09-28
 category: releases
 tags:     []
 summary:  "[Mesa 7.6](https://docs.mesa3d.org/relnotes/7.6.html) is released. This is a new feature

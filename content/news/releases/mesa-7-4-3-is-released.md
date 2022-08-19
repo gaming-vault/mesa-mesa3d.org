@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 7.4.3 is released"
-date:     2009-06-19 00:00:00
+date:     2009-06-19
 category: releases
 tags:     []
 ---

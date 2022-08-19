@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 18.1.8 and Mesa 18.2.0 are released"
-date:     2018-09-07 00:00:00
+date:     2018-09-07
 category: releases
 tags:     []
 ---

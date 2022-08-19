@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 20.0.2 is released"
-date:     2020-03-18 00:00:00
+date:     2020-03-18
 category: releases
 tags:     []
 ---

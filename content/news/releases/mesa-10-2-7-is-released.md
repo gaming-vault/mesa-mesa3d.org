@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 10.2.7 is released"
-date:     2014-09-06 00:00:00
+date:     2014-09-06
 category: releases
 tags:     []
 ---

@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 7.4 is released"
-date:     2009-03-27 00:00:00
+date:     2009-03-27
 category: releases
 tags:     []
 ---

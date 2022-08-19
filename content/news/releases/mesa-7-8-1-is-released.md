@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 7.8.1 is released"
-date:     2010-04-05 00:00:00
+date:     2010-04-05
 category: releases
 tags:     []
 ---

@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 4.0.1 has been released"
-date:     2001-12-17 00:00:00
+date:     2001-12-17
 category: releases
 tags:     []
 summary:  "Mesa 4.0.1 has been released. This is a stable bug-fix release."

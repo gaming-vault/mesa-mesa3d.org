@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 9.0.3 is released"
-date:     2013-02-21 00:00:00
+date:     2013-02-21
 category: releases
 tags:     []
 ---

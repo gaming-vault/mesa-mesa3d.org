@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 19.2.0 is released"
-date:     2019-09-25 00:00:00
+date:     2019-09-25
 category: releases
 tags:     []
 ---

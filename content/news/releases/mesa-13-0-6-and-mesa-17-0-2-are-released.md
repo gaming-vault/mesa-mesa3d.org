@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 13.0.6 and Mesa 17.0.2 are released"
-date:     2017-03-20 00:00:00
+date:     2017-03-20
 category: releases
 tags:     []
 summary:  "[Mesa 13.0.6](https://docs.mesa3d.org/relnotes/13.0.6.html) and [Mesa

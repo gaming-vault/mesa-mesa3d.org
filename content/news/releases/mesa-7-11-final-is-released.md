@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 7.11 (final) is released"
-date:     2011-07-31 00:00:00
+date:     2011-07-31
 category: releases
 tags:     []
 ---

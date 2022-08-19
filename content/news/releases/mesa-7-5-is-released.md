@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 7.5 is released"
-date:     2009-07-17 00:00:00
+date:     2009-07-17
 category: releases
 tags:     []
 ---

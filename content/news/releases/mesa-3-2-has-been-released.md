@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 3.2 has been released"
-date:     2000-04-24 00:00:00
+date:     2000-04-24
 category: releases
 tags:     []
 summary:  "Mesa 3.2 has been released. Here's what's new since the beta release:"

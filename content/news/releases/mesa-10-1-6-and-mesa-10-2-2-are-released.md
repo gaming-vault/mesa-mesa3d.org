@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 10.1.6 and Mesa 10.2.2 are released"
-date:     2014-06-24 00:00:00
+date:     2014-06-24
 category: releases
 tags:     []
 ---

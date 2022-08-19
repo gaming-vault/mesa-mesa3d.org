@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 22.0.0 is released"
-date:     2022-03-09 14:01:09
+date:     2022-03-09
 category: releases
 tags:     []
 ---

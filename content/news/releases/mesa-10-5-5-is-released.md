@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 10.5.5 is released"
-date:     2015-05-11 00:00:00
+date:     2015-05-11
 category: releases
 tags:     []
 ---

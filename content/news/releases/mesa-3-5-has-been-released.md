@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 3.5 has been released"
-date:     2001-06-21 00:00:00
+date:     2001-06-21
 category: releases
 tags:     []
 summary:  "Mesa 3.5 has been released. This is a new development release."

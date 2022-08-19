@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 10.5.9 is released"
-date:     2015-07-04 00:00:00
+date:     2015-07-04
 category: releases
 tags:     []
 summary:  "[Mesa 10.5.9](https://docs.mesa3d.org/relnotes/10.5.9.html) is released. This is a bug-fix

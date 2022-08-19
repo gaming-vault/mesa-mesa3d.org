@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 8.0 is released"
-date:     2012-02-09 00:00:00
+date:     2012-02-09
 category: releases
 tags:     []
 ---

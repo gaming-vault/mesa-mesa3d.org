@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 7.1 is released"
-date:     2008-08-26 00:00:00
+date:     2008-08-26
 category: releases
 tags:     []
 ---

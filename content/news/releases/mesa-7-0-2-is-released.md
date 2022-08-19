@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 7.0.2 is released"
-date:     2007-11-10 00:00:00
+date:     2007-11-10
 category: releases
 tags:     []
 ---

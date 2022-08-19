@@ -1,6 +1,6 @@
 ---
 title:    "Mesa demos 8.5.0 is released"
-date:     2022-05-30 15:08:00
+date:     2022-05-30
 category: releases
 tags:     [mesa-demos]
 ---

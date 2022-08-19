@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 6.3 has been released"
-date:     2005-07-20 00:00:00
+date:     2005-07-20
 category: releases
 tags:     []
 summary:  "Mesa 6.3 has been released. This is a development release with new

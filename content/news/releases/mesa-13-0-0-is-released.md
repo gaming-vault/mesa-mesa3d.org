@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 13.0.0 is released"
-date:     2016-11-01 00:00:00
+date:     2016-11-01
 category: releases
 tags:     []
 ---

@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 8.0.3 is released"
-date:     2012-05-18 00:00:00
+date:     2012-05-18
 category: releases
 tags:     []
 ---

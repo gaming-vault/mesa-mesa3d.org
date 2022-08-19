@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 6.5.1 has been released"
-date:     2006-09-15 00:00:00
+date:     2006-09-15
 category: releases
 tags:     []
 ---

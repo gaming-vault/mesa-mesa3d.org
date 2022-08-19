@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 17.1.5 is released"
-date:     2017-07-14 00:00:00
+date:     2017-07-14
 category: releases
 tags:     []
 ---

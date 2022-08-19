@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 19.0.7 is released"
-date:     2019-06-24 00:00:00
+date:     2019-06-24
 category: releases
 tags:     []
 summary:  "[Mesa 19.0.7](https://docs.mesa3d.org/relnotes/19.0.7.html) is released. This is a bug-fix

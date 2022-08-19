@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 18.1.9 is released"
-date:     2018-09-24 00:00:00
+date:     2018-09-24
 category: releases
 tags:     []
 summary:  "[Mesa 18.1.9](https://docs.mesa3d.org/relnotes/18.1.9.html) is released. This is a bug-fix

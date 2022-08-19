@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 9.2.2 is released"
-date:     2013-10-18 00:00:00
+date:     2013-10-18
 category: releases
 tags:     []
 ---

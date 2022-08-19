@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 18.3.6 is released"
-date:     2019-04-05 00:00:00
+date:     2019-04-05
 category: releases
 tags:     []
 summary:  "[Mesa 18.3.6](https://docs.mesa3d.org/relnotes/18.3.6.html) is released. This is a bug-fix

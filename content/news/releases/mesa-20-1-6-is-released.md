@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 20.1.6 is released"
-date:     2020-08-19 22:57:22
+date:     2020-08-19
 category: releases
 tags:     []
 ---

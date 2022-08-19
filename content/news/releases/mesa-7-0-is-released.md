@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 7.0 is released"
-date:     2007-06-22 00:00:00
+date:     2007-06-22
 category: releases
 tags:     []
 ---

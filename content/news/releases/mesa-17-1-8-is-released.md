@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 17.1.8 is released"
-date:     2017-08-28 00:00:00
+date:     2017-08-28
 category: releases
 tags:     []
 ---

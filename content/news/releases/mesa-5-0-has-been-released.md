@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 5.0 has been released"
-date:     2002-11-13 00:00:00
+date:     2002-11-13
 category: releases
 tags:     []
 summary:  "Mesa 5.0 has been released. This is a stable release which implements

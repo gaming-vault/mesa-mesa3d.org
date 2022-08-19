@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 9.1 is released"
-date:     2013-02-22 00:00:00
+date:     2013-02-22
 category: releases
 tags:     []
 ---

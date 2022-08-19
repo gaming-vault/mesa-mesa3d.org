@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 10.0.1 and Mesa 9.2.5 are released"
-date:     2013-12-12 00:00:00
+date:     2013-12-12
 category: releases
 tags:     []
 ---

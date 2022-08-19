@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 18.2.3 is released"
-date:     2018-10-19 00:00:00
+date:     2018-10-19
 category: releases
 tags:     []
 ---

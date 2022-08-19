@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 19.3.4 is released"
-date:     2020-02-13 00:00:00
+date:     2020-02-13
 category: releases
 tags:     []
 ---

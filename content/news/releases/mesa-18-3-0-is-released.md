@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 18.3.0 is released"
-date:     2018-12-07 00:00:00
+date:     2018-12-07
 category: releases
 tags:     []
 ---

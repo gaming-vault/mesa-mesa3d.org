@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 21.0.0 is released"
-date:     2021-03-11 16:45:24
+date:     2021-03-11
 category: releases
 tags:     []
 aliases:  [/news/releases/mesa-21-0-is-released/]

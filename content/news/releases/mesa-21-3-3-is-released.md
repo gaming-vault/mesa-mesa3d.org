@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 21.3.3 is released"
-date:     2021-12-29 21:38:23
+date:     2021-12-29
 category: releases
 tags:     []
 ---

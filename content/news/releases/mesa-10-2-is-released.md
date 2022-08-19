@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 10.2 is released"
-date:     2014-06-06 00:00:00
+date:     2014-06-06
 category: releases
 tags:     []
 summary:  "[Mesa 10.2](https://docs.mesa3d.org/relnotes/10.2.html) is released. This is a new development

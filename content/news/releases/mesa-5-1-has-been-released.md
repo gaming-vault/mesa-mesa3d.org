@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 5.1 has been released"
-date:     2003-12-17 00:00:00
+date:     2003-12-17
 category: releases
 tags:     []
 summary:  "Mesa 5.1 has been released. This is a new development release. Mesa 6.0

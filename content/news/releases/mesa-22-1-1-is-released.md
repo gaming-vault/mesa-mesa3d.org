@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 22.1.1 is released"
-date:     2022-06-01 16:57:56
+date:     2022-06-01
 category: releases
 tags:     []
 ---

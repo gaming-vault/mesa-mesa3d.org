@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 5.0.2 has been released"
-date:     2003-09-05 00:00:00
+date:     2003-09-05
 category: releases
 tags:     []
 summary:  "Mesa 5.0.2 has been released. This is a stable, bug-fix release."

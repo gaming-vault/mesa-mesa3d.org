@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 10.2.4 is released"
-date:     2014-07-18 00:00:00
+date:     2014-07-18
 category: releases
 tags:     []
 ---

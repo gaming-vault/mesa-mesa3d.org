@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 10.2.9 and Mesa 10.3.1 are released"
-date:     2014-10-12 00:00:00
+date:     2014-10-12
 category: releases
 tags:     []
 summary:  "[Mesa 10.2.9](https://docs.mesa3d.org/relnotes/10.2.9.html) and [Mesa

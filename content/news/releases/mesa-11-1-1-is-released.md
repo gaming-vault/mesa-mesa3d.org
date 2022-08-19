@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 11.1.1 is released"
-date:     2016-01-13 00:00:00
+date:     2016-01-13
 category: releases
 tags:     []
 ---

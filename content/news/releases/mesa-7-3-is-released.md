@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 7.3 is released"
-date:     2009-01-22 00:00:00
+date:     2009-01-22
 category: releases
 tags:     []
 ---

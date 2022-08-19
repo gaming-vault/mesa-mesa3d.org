@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 21.1.7 is released"
-date:     2021-08-11 22:14:09
+date:     2021-08-11
 category: releases
 tags:     []
 ---

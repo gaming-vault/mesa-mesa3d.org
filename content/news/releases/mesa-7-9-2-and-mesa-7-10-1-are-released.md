@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 7.9.2 and Mesa 7.10.1 are released"
-date:     2011-03-02 00:00:00
+date:     2011-03-02
 category: releases
 tags:     []
 ---

@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 11.1.3 and Mesa 11.2.1 are released"
-date:     2016-04-17 00:00:00
+date:     2016-04-17
 category: releases
 tags:     []
 ---

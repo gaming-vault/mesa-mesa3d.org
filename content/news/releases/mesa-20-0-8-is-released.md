@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 20.0.8 is released"
-date:     2020-06-11 00:00:00
+date:     2020-06-11
 category: releases
 tags:     []
 summary:  "[Mesa 20.0.8](https://docs.mesa3d.org/relnotes/20.0.8.html) is released. This is a bug fix

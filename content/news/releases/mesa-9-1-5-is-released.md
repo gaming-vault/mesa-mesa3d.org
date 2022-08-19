@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 9.1.5 is released"
-date:     2013-07-17 00:00:00
+date:     2013-07-17
 category: releases
 tags:     []
 ---

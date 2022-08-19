@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 20.0.4 is released"
-date:     2020-04-03 00:00:00
+date:     2020-04-03
 category: releases
 tags:     []
 ---

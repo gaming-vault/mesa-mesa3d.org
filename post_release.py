@@ -37,7 +37,7 @@ def post_news(version: str) -> None:
         f.write(textwrap.dedent(f'''\
             ---
             title:    "Mesa {version} is released"
-            date:     {now.strftime("%Y-%m-%d %H:%M:%S")}
+            date:     {now.strftime("%F")}
             category: releases
             tags:     []
             ---

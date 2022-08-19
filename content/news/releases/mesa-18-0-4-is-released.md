@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 18.0.4 is released"
-date:     2018-05-17 00:00:00
+date:     2018-05-17
 category: releases
 tags:     []
 ---

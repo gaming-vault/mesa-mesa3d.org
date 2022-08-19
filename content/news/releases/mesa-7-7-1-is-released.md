@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 7.7.1 is released"
-date:     2010-03-28 00:00:00
+date:     2010-03-28
 category: releases
 tags:     []
 summary:  "[Mesa 7.7.1](https://docs.mesa3d.org/relnotes/7.7.1.html) is released. This is a bug-fix

@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 20.2.3 is released"
-date:     2020-11-23 11:32:14
+date:     2020-11-23
 category: releases
 tags:     []
 ---

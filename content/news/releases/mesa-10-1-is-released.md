@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 10.1 is released"
-date:     2014-03-04 00:00:00
+date:     2014-03-04
 category: releases
 tags:     []
 ---

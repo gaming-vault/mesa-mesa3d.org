@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 10.0.2 is released"
-date:     2014-01-09 00:00:00
+date:     2014-01-09
 category: releases
 tags:     []
 ---

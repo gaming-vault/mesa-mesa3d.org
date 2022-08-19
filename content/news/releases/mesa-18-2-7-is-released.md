@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 18.2.7 is released"
-date:     2018-12-13 00:00:00
+date:     2018-12-13
 category: releases
 tags:     []
 ---

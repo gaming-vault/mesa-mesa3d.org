@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 21.2.4 is released"
-date:     2021-10-14 13:26:04
+date:     2021-10-14
 category: releases
 tags:     []
 ---

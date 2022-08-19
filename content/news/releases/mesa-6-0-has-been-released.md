@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 6.0 has been released"
-date:     2004-01-16 00:00:00
+date:     2004-01-16
 category: releases
 tags:     []
 summary:  "Mesa 6.0 has been released. This is a stabilization of the 5.1 release

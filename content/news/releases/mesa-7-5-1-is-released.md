@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 7.5.1 is released"
-date:     2009-09-03 00:00:00
+date:     2009-09-03
 category: releases
 tags:     []
 ---

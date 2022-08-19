@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 10.4.7 is released"
-date:     2015-03-20 00:00:00
+date:     2015-03-20
 category: releases
 tags:     []
 ---

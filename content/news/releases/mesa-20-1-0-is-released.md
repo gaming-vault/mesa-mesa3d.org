@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 20.1.0 is released"
-date:     2020-05-27 00:00:00
+date:     2020-05-27
 category: releases
 tags:     []
 ---

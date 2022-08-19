@@ -1,6 +1,6 @@
 ---
 title:    "Mesa 10.3.6 and Mesa 10.4.1 are released"
-date:     2014-12-29 00:00:00
+date:     2014-12-29
 category: releases
 tags:     []
 ---
