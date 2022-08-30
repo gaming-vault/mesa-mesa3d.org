@@ -22,7 +22,7 @@ def update_version(version: str) -> None:
                     return f'  {tag}: {version}\n'
             return line
         for line in f:
-            print(replace_version(line).rstrip())
+            print(replace_version(line, tag).rstrip())
 
     subprocess.run(['git', 'add', p])
 
@@ -42,7 +42,7 @@ def post_news(version: str) -> None:
             tags:     []
             ---
             [Mesa {version}](https://docs.mesa3d.org/relnotes/{version}.html) is released.
-        ''')
+        '''))
         if version.endswith('.0'):
             f.write('This is a new development release. ')
             f.write('See the release notes for more information about this release.')
