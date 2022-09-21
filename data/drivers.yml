@@ -1,5 +1,8 @@
 - category: Hardware
   drivers:
+  - name: AMD R300
+    description: >-
+      The R300 driver supports AMD's Radeon R300 GPU series.
   - name: AMD R600
     external_url: https://www.x.org/wiki/RadeonFeature/
     description: >-
@@ -141,9 +144,6 @@
   - name: AMD R200
     description: >-
       The R200 driver supports AMD's Radeon R200 GPU series.
-  - name: AMD R300
-    description: >-
-      The R300 driver supports AMD's Radeon R300 GPU series.
   - name: i915
     description: >-
       The i915 driver supports Intel's GMA 915G as well as the i830,
