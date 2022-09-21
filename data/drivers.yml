@@ -146,7 +146,7 @@
       The R300 driver supports AMD's Radeon R300 GPU series.
   - name: i915
     description: >-
-      The i915 driver supports Intel's GMA 916G as well as the i830,
+      The i915 driver supports Intel's GMA 915G as well as the i830,
       i845 and i865 integrated GPU series.
   - name: Intel i965
     description: >-
