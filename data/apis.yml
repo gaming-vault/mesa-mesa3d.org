@@ -47,9 +47,3 @@
           provides access to graphics hardware acceleration capabilities
           for video processing.
   url: https://freedesktop.org/wiki/Software/vaapi/
-- name: XvMC
-  body: >-
-          XvMC is an extension of the X video extension (Xv) for the X Window
-          System. The XvMC API allows video programs to offload portions of
-          the video decoding process to the GPU hardware.
-  url: https://en.wikipedia.org/wiki/X-Video_Motion_Compensation
