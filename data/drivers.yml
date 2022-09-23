@@ -138,8 +138,8 @@
 - category: Legacy drivers
   note: >-
     Several drivers has been removed from the main branch, and now live on
-    in the "Amber" branch where they are community maintained and only
-    receive critical fixes.
+    in the [Amber](https://docs.mesa3d.org/amber.html) branch where they are
+    community maintained and only receive critical fixes.
   drivers:
   - name: AMD R200
     description: >-

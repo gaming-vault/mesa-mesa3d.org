@@ -5,7 +5,7 @@
   {{ with .note }}
   <div class="alert alert-info">
     <h5>Note</h5>
-    <p>{{ . }}</p>
+    <p>{{ . | markdownify }}</p>
   </div>
   {{ end }}
 
