@@ -2,14 +2,6 @@
   flex: none;
 }
 
-hr {
-  background: none !important;
-  height: 0 !important;
-  opacity: 100% !important;
-  border: 0 !important;
-  border-top: 1px solid rgba(0,0,0,.1) !important;
-}
-
 h1, h2, h3, h4, h5, h6,
 .h1, .h2, .h3, .h4, .h5, .h6 {
   font-weight: 600 !important;
