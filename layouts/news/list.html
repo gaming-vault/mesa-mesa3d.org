@@ -33,10 +33,14 @@
   <nav aria-label="Page navigation">
     <ul class="pagination">
       <li class="page-item{{ if not $pag.HasPrev }} disabled{{ end }}">
-        <a class="page-link"{{ if $pag.HasPrev }} href="{{ $pag.First.URL }}"{{ end }}>&laquo;</a>
+        <a class="page-link"{{ if $pag.HasPrev }} href="{{ $pag.First.URL }}"{{ end }} aria-label="First">
+          <span aria-hidden="true">&laquo;</span>
+        </a>
       </li>
       <li class="page-item{{ if not $pag.HasPrev }} disabled{{ end }}">
-        <a class="page-link"{{ if $pag.HasPrev }} href="{{ $pag.Prev.URL }}"{{ end }}>&lsaquo;</a>
+        <a class="page-link"{{ if $pag.HasPrev }} href="{{ $pag.Prev.URL }}"{{ end }} aria-label="Previous">
+          <span aria-hidden="true">&lsaquo;</span>
+        </a>
       </li>
 
       {{ range where $pag.Pagers "PageNumber" "in" (seq $lower_limit $upper_limit) }}
@@ -46,10 +50,14 @@
       {{ end }}
 
       <li class="page-item{{ if not $pag.HasNext }} disabled{{ end }}">
-        <a class="page-link"{{ if $pag.HasNext }} href="{{ $pag.Next.URL }}"{{ end }}>&rsaquo;</a>
+        <a class="page-link"{{ if $pag.HasNext }} href="{{ $pag.Next.URL }}"{{ end }} aria-label="Next">
+          <span aria-hidden="true">&rsaquo;</span>
+        </a>
       </li>
       <li class="page-item{{ if not $pag.HasNext }} disabled{{ end }}">
-        <a class="page-link"{{ if $pag.HasNext }} href="{{ $pag.Last.URL }}"{{ end }}>&raquo;</a>
+        <a class="page-link"{{ if $pag.HasNext }} href="{{ $pag.Last.URL }}"{{ end }} aria-label="Last">
+          <span aria-hidden="true">&raquo;</span>
+        </a>
       </li>
     </ul>
   </nav>
