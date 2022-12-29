@@ -23,3 +23,7 @@ footer a:any-link {
   color: inherit;
   text-decoration: none;
 }
+
+#apis-collapse .card-footer .btn::after {
+  content: "»";
+}
