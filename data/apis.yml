@@ -1,29 +1,34 @@
 - name: OpenGL
-  logo: OpenGL_RGB_June16.svg
+  logo_light: OpenGL_RGB_June16.svg
+  logo_dark: OpenGL_White_June16.svg
   body: >-
           OpenGL is a cross-platform, industry standard graphics
           programming API for 3D graphics.
   url: https://www.opengl.org/
 - name: OpenGL ES
-  logo: OpenGL ES_RGB_Nov19.svg
+  logo_light: OpenGL ES_RGB_Nov19.svg
+  logo_dark: OpenGL ES_White_Nov19.svg
   body: >-
           OpenGL ES is the mobile subset of OpenGL. It's supported on all
           major mobile platforms, and is also the base for WebGL.
   url: https://www.khronos.org/opengles/
 - name: Vulkan
-  logo: Vulkan_RGB_Dec16.svg
+  logo_light: Vulkan_RGB_Dec16.svg
+  logo_dark: Vulkan_White_Dec16.svg
   body: >-
           Vulkan is the next-generation graphics programming API from The
           Khronos® Group.
   url: https://www.khronos.org/vulkan/
 - name: EGL
-  logo: EGL_RGB_June16.svg
+  logo_light: EGL_RGB_June16.svg
+  logo_dark: EGL_White_June16.svg
   body: >-
           EGL is an interface between Khronos rendering APIs such as OpenGL
           or OpenVG and the underlying native platform window system.
   url: https://www.khronos.org/egl/
 - name: OpenMAX
-  logo: OpenMAX_RGB_June16.svg
+  logo_light: OpenMAX_RGB_June16.svg
+  logo_dark: OpenMAX_White_June16.svg
   body: >-
           OpenMAX is a non-proprietary and royalty-free cross-platform set
           of C-language programming interfaces, provides abstractions for
