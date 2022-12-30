@@ -30,7 +30,8 @@
           processing of audio, video, and still images.
   url: https://www.khronos.org/openmax/
 - name: OpenCL
-  logo: OpenCL_RGB_Apr20.svg
+  logo_light: OpenCL_RGB_Apr20.svg
+  logo_dark: OpenCL_inverted_Apr20.svg
   body: >-
           OpenCL is a framework for writing programs that execute across
           heterogeneous platforms consisting of CPUs, GPUs, DSPs, FPGAs
