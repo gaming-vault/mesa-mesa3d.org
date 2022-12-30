@@ -112,3 +112,11 @@ svg#gears {
 .blue {
   animation-duration: 2.5714285s;
 }
+
+[data-bs-theme="light"] .dark-only {
+  display: none;
+}
+
+[data-bs-theme="dark"] .light-only {
+  display: none;
+}
