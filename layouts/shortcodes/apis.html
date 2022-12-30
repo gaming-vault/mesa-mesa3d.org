@@ -3,7 +3,7 @@
     {{ range $.Site.Data.apis }}
     <div class="card-group pb-4">
       <div class="card">
-        <div class="card-header d-flex align-items-center">
+        <div class="card-header">
           {{ if and .logo_light .logo_dark }}
           <img class="img-fluid align-self-start light-only" style="height: 3.5rem" src="{{ printf "assets/apis/%s" .logo_light | relURL }}" alt="{{ .name }}">
           <img class="img-fluid align-self-start dark-only" style="height: 3.5rem" src="{{ printf "assets/apis/%s" .logo_dark | relURL }}" alt="{{ .name }}">
