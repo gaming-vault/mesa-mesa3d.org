@@ -23,7 +23,7 @@
       (() => {
         const mq = window.matchMedia('(prefers-color-scheme: dark)');
         const update = (m) => document.documentElement.setAttribute('data-bs-theme', m.matches ? 'dark' : 'light');
-        mq.addEventListener('change', (e) => update(e))
+        mq.addEventListener('change', (e) => update(e));
         update(mq);
       })();
     </script>
