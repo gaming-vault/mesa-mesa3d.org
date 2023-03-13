@@ -3,8 +3,14 @@
   float: right;
   width: 1em;
   height: 1em;
-  transition: all 0.2s;
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-bs-toggle="collapse"] > a > svg {
+    transition: transform 0.2s;
+  }
+}
+
 [data-bs-toggle="collapse"].collapsed > a > svg {
   transform: rotate(180deg);
 }
