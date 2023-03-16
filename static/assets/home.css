@@ -17,8 +17,8 @@
 
 @media (min-width: 1200px) {
   .collapse.open-on-xl {
-    display: block !important;
-    height: auto !important;
+    display: block;
+    height: auto;
     visibility: visible;
   }
 }
