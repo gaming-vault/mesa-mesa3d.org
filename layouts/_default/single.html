@@ -1,5 +1,6 @@
 {{- define "main" -}}
 <main class="container my-3">
+{{ partial "breadcrumbs.html" . }}
 
 <h1>{{ .Title | markdownify }}</h1>
 {{ .Content }}
