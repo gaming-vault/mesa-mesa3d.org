@@ -25,6 +25,10 @@ development (sorted alphabetically):
 Volunteers have made significant contributions to all parts of Mesa,
 including complete device drivers.
 
+There's really too many to mention here, and the list keeps on changing
+but you can see an up-to-date list of significant contributors on our
+GitLab [here][contributors].
+
 [AMD]: https://www.amd.com
 [Collabora]: https://www.collabora.com
 [Google]: https://opensource.google
@@ -34,3 +38,4 @@ including complete device drivers.
 [Valve]: https://www.valvesoftware.com
 [VMware]: https://www.vmware.com
 [LunarG]: https://www.lunarg.com
+[contributors]: https://gitlab.freedesktop.org/mesa/mesa/-/graphs/main?ref_type=heads
