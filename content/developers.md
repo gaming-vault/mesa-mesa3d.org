@@ -17,6 +17,7 @@ include (sorted alphabetically):
 The following companies can be contacted for custom Mesa / 3D graphics
 development (sorted alphabetically):
 
+- [Collabora]
 - [Igalia]
 - [LunarG]
 
