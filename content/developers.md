@@ -3,19 +3,16 @@ Title: Developers
 ---
 Both professional and volunteer developers contribute to Mesa.
 
-[VMware] employs several of the main Mesa developers including Brian Paul
-and Keith Whitwell.
+Some of the companies that has made significant contributions
+include (sorted alphabetically):
 
-In the past, Tungsten Graphics contracts implemented many Mesa features
-including:
-
--  DRI drivers for Intel i965, i945, i915 and other chips
--  Advanced memory manager and framebuffer object support
--  Shading language compiler and OpenGL 2.0 support
--  MiniGLX environment
-
-Other companies including [Intel] and RedHat also actively contribute to
-the project. Intel has recently contributed the new GLSL compiler in Mesa 7.9.
+- [AMD]
+- [Collabora]
+- [Google]
+- [Intel]
+- [Red Hat]
+- [Valve]
+- [VMware]
 
 The following companies can be contacted for custom Mesa / 3D graphics
 development (sorted alphabetically):
@@ -26,7 +23,12 @@ development (sorted alphabetically):
 Volunteers have made significant contributions to all parts of Mesa,
 including complete device drivers.
 
-[VMware]: https://www.vmware.com
+[AMD]: https://www.amd.com
+[Collabora]: https://www.collabora.com
+[Google]: https://opensource.google
 [Intel]: https://01.org/linuxgraphics
+[Red Hat]: https://www.redhat.com
+[Valve]: https://www.valvesoftware.com
+[VMware]: https://www.vmware.com
 [Igalia]: https://www.igalia.com
 [LunarG]: https://www.lunarg.com
