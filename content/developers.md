@@ -9,6 +9,7 @@ include (sorted alphabetically):
 - [AMD]
 - [Collabora]
 - [Google]
+- [Igalia]
 - [Intel]
 - [Red Hat]
 - [Valve]
@@ -27,9 +28,9 @@ including complete device drivers.
 [AMD]: https://www.amd.com
 [Collabora]: https://www.collabora.com
 [Google]: https://opensource.google
+[Igalia]: https://www.igalia.com
 [Intel]: https://01.org/linuxgraphics
 [Red Hat]: https://www.redhat.com
 [Valve]: https://www.valvesoftware.com
 [VMware]: https://www.vmware.com
-[Igalia]: https://www.igalia.com
 [LunarG]: https://www.lunarg.com
