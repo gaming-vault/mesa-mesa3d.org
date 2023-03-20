@@ -15,12 +15,16 @@ include (sorted alphabetically):
 - [Valve]
 - [VMware]
 
+## Contractors
+
 The following companies can be contacted for custom Mesa / 3D graphics
 development (sorted alphabetically):
 
 - [Collabora]
 - [Igalia]
 - [LunarG]
+
+## Volunteers
 
 Volunteers have made significant contributions to all parts of Mesa,
 including complete device drivers.
