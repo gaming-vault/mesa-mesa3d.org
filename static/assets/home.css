@@ -119,8 +119,12 @@ svg#gears {
   animation-duration: 2.5714285s;
 }
 
-[data-bs-theme="light"] .dark-only {
+.dark-only {
   display: none;
+}
+
+[data-bs-theme="dark"] .dark-only {
+  display: block;
 }
 
 [data-bs-theme="dark"] .light-only {
