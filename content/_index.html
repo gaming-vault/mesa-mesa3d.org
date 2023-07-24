@@ -7,7 +7,7 @@ outputs:
 CustomCSS: assets/home.css
 ---
 
-<h2 class="collapsed d-xl-none" data-bs-toggle="collapse" data-bs-target="#apis-collapse" aria-expanded="false" aria-controls="apis-collapse">
+<h2 id="featured-apis" class="d-xl-none" data-bs-toggle="collapse" data-bs-target="#apis-collapse" aria-expanded="false" aria-controls="apis-collapse">
   <a role="button">
     Featured APIs
     {{< chevron-up >}}
@@ -19,7 +19,7 @@ CustomCSS: assets/home.css
 
 <hr>
 
-<h2 class="collapsed" data-bs-toggle="collapse" data-bs-target="#drivers-collapse" aria-expanded="false" aria-controls="drivers-collapse">
+<h2 id="supported-drivers" data-bs-toggle="collapse" data-bs-target="#drivers-collapse" aria-expanded="false" aria-controls="drivers-collapse">
   <a role="button">
     Supported Drivers
     {{< chevron-up >}}
@@ -27,6 +27,13 @@ CustomCSS: assets/home.css
 </h2>
 
 {{< drivers >}}
+
+<script>
+  document.getElementById('featured-apis').classList.add('collapsed');
+  document.getElementById('supported-drivers').classList.add('collapsed');
+  document.getElementById('apis-collapse').classList.add('collapse');
+  document.getElementById('drivers-collapse').classList.add('collapse');
+</script>
 
 <hr>
 
