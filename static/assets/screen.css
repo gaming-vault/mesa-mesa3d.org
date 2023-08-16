@@ -23,7 +23,3 @@ footer a:any-link {
 #apis-collapse .card-footer .btn::after {
   content: "»";
 }
-
-[data-bs-theme="dark"] {
-  --bs-body-color: #dee2e6 /* $gray-300 */;
-}
