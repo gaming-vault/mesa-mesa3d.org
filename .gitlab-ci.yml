@@ -7,9 +7,9 @@ workflow:
     # do not duplicate pipelines on merge pipelines
     - if: $CI_COMMIT_BRANCH && $CI_OPEN_MERGE_REQUESTS && $CI_PIPELINE_SOURCE == "push"
       when: never
-    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
-    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
-    - if: $CI_PROJECT_NAMESPACE != "mesa"
+    - if: &merged $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - if: &merge-request $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: &fork $CI_PROJECT_NAMESPACE != "mesa"
 
 test:
   script:
