@@ -11,24 +11,21 @@ workflow:
     - if: &merge-request $CI_PIPELINE_SOURCE == "merge_request_event"
     - if: &fork $CI_PROJECT_NAMESPACE != "mesa"
 
-test:
+pages:
+  stage: deploy
   script:
-  - BASE_URL="https://$CI_PROJECT_NAMESPACE.$CI_PAGES_DOMAIN/-/$CI_PROJECT_NAME/-/jobs/$CI_JOB_ID/artifacts/public/"
-  - HUGO_UGLYURLS=true hugo --buildDrafts --buildFuture --baseURL=$BASE_URL
-  - echo "Website deployed at $BASE_URL/index.html"
+    - hugo --baseURL=$BASE_URL --buildFuture $EXTRA_ARGS
+    - echo "Website deployed at $BASE_URL/index.html"
   artifacts:
     expose_as: 'Preview changes'
     paths:
-    - public/
-  except:
-  - main
-
-pages:
-  script:
-  - test -n "$PAGES_DEPLOY_URL" || PAGES_DEPLOY_URL="$CI_PAGES_URL"
-  - hugo --baseURL="$PAGES_DEPLOY_URL" --buildFuture
-  artifacts:
-    paths:
-    - public
-  only:
-  - main
+      - public/
+  rules:
+    - if: *merged
+      variables:
+        BASE_URL: $PAGES_DEPLOY_URL
+    - if: *merge-request
+      variables:
+        BASE_URL: "https://$CI_PROJECT_NAMESPACE.$CI_PAGES_DOMAIN/-/$CI_PROJECT_NAME/-/jobs/$CI_JOB_ID/artifacts/public/"
+        EXTRA_ARGS: --buildDrafts
+        HUGO_UGLYURLS: true
