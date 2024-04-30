@@ -84,7 +84,8 @@
       endorsed by NVIDIA.
   - name: NVK
     description: >-
-      This is a Vulkan driver for NVIDIA GPUs.
+      This is a Vulkan driver for NVIDIA Turing (RTX20xx and GTX 16xx) and later
+      GPUs. It is not endorsed by NVIDIA.
   - name: Panfrost
     docs_article: drivers/panfrost.html
     description: >-
@@ -93,7 +94,8 @@
       driver, and is not endorsed by ARM.
   - name: Imagination
     description: >-
-      This driver supports the PowerVR Rogue GPUs from Imagination.
+      This driver supports Imagination Technologies' PowerVR Rogue GPUs and is
+      largely developed by the company.
 - category: Layered Drivers
   drivers:
   - name: Microsoft D3D12
