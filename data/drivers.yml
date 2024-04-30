@@ -90,8 +90,8 @@
     docs_article: drivers/panfrost.html
     description: >-
       Panfrost is a free and open source driver for the ARM Mali Midgard,
-      Bifrost and Valhall GPUs. It's a reverse-engineered, community-developed
-      driver, and is not endorsed by ARM.
+      Bifrost and Valhall GPUs. It's a community-developed driver, built
+      with support from Arm.
   - name: Imagination Technologies PowerVR
     docs_article: drivers/powervr.html
     description: >-
