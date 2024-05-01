@@ -92,10 +92,11 @@
       Panfrost is a free and open source driver for the ARM Mali Midgard
       and Bifrost GPUs. It's a reverse-engineered, community-developed
       driver, and is not endorsed by ARM.
-  - name: Imagination
+  - name: Imagination Technologies PowerVR
+    docs_article: drivers/powervr.html
     description: >-
-      This driver supports Imagination Technologies' PowerVR Rogue GPUs and is
-      largely developed by the company.
+      The PowerVR Vulkan driver supports Imagination Technologies' PowerVR Rogue
+      GPUs. It's officially supported by Imagination Technologies.
 - category: Layered Drivers
   drivers:
   - name: Microsoft D3D12
