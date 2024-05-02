@@ -142,7 +142,7 @@
   - name: Softpipe
     description: >-
       The Softpipe driver is a reference software rasterizer; it's slow but
-      accurate. It's mostly useful for testing, and on systems that lacks
+      accurate. It's mostly useful for testing, and on systems that lack
       support for LLVM.
 - category: Legacy drivers
   note: >-
