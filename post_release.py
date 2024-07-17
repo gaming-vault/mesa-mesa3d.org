@@ -2,11 +2,12 @@
 
 import argparse
 import datetime
-from pkg_resources import parse_version
 import fileinput
 import pathlib
 import subprocess
 import textwrap
+
+from packaging.version import Version
 
 
 def update_version(version: str) -> None:
@@ -18,7 +19,7 @@ def update_version(version: str) -> None:
             if f'{tag}:' in line:
                 # Avoid overwriting 20.1.0 when releasing 20.0.8
                 old_version = line.split(':')[1].strip()
-                if parse_version(old_version) < parse_version(version):
+                if Version(old_version) < Version(version):
                     return f'  {tag}: {version}\n'
             return line
         for line in f:
