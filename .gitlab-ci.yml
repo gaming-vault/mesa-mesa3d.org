@@ -15,6 +15,7 @@ test:
   script:
   - BASE_URL="https://$CI_PROJECT_NAMESPACE.$CI_PAGES_DOMAIN/-/$CI_PROJECT_NAME/-/jobs/$CI_JOB_ID/artifacts/public/"
   - HUGO_UGLYURLS=true hugo --buildDrafts --buildFuture --baseURL=$BASE_URL
+  - echo "Website deployed at $BASE_URL/index.html"
   artifacts:
     expose_as: 'Preview changes'
     paths:
