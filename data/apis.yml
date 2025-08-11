@@ -34,12 +34,6 @@
           heterogeneous platforms consisting of CPUs, GPUs, DSPs, FPGAs
           and other processors or hardware accelerators.
   url: https://www.khronos.org/opencl/
-- name: VDPAU
-  body: >-
-          VDPAU is the Video Decode and Presentation API for UNIX. It
-          provides an interface to video decode acceleration and
-          presentation hardware present in modern GPUs.
-  url: https://www.freedesktop.org/wiki/Software/VDPAU/
 - name: VA-API
   body: >-
           VA-API is an open-source library and API specification, which
