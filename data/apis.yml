@@ -26,14 +26,6 @@
           EGL is an interface between Khronos rendering APIs such as OpenGL
           or OpenVG and the underlying native platform window system.
   url: https://www.khronos.org/egl/
-- name: OpenMAX
-  logo_light: OpenMAX_RGB_June16.svg
-  logo_dark: OpenMAX_White_June16.svg
-  body: >-
-          OpenMAX is a non-proprietary and royalty-free cross-platform set
-          of C-language programming interfaces, provides abstractions for
-          processing of audio, video, and still images.
-  url: https://www.khronos.org/openmax/
 - name: OpenCL
   logo_light: OpenCL_RGB_Apr20.svg
   logo_dark: OpenCL_white_Apr20.svg
