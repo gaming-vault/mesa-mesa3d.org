@@ -11,7 +11,7 @@ Mesa 6.3.2 has been released.
 there was no public release of version 6.3.1.
 {{< /alert >}}
 
-[Changes in version 6.3.1](versions.html#6.3.2)
+[Changes in version 6.3.1]({{< param DocsURL >}}/relnotes/6.3.2)
 
 The MD5 checksums are:
 

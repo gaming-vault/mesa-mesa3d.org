@@ -6,4 +6,4 @@ tags:     []
 ---
 Mesa is now using git as its source code management system. The previous
 CVS repository should no longer be used. See the [repository
-page](repository.html) for more information.
+page]({{< param DocsURL >}}/repository.html) for more information.
